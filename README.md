@@ -19,5 +19,29 @@ Este projeto é uma aplicação web simples e responsiva que exibe a previsão d
 - API de Geocodificação Open-Meteo
 - Geolocalização via navegador
 
-## 📦 Estrutura do projeto
+
+## 📸 Preview
+
+![preview](screenshot.png) <!-- substitua por uma imagem real se quiser -->
+
+## 🧠 Desenvolvimento assistido por IA
+
+Durante o desenvolvimento, foram utilizadas ferramentas de IA para:
+- Sugerir melhorias na estrutura do código
+- Otimizar a experiência visual
+- Refatorar funções e lógica de exibição
+- Criar textos, documentação e conteúdo de divulgação
+
+## 📥 Como usar
+
+1. Clone o repositório:
+   git clone https://github.com/k4rin/Api-clima
+
+   Abra o arquivo index.html em seu navegador.
+
+Digite o nome de uma cidade e clique em Buscar — ou permita o uso da sua localização para previsão automática.
+
+## 📄 Licença
+Este projeto está sob a licença MIT. Sinta-se à vontade para usar, modificar e compartilhar.
+
 
