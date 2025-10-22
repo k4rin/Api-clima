@@ -22,7 +22,8 @@ Este projeto é uma aplicação web simples e responsiva que exibe a previsão d
 
 ## 📸 Preview
 
-![preview](screenshot.png) <!-- substitua por uma imagem real se quiser -->
+<img width="1358" height="729" alt="Sem título" src="https://github.com/user-attachments/assets/290b89c9-4baa-49c2-bdd6-8e0b9c0bfddb" />
+->
 
 ## 🧠 Desenvolvimento assistido por IA
 
