@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>App de Clima (Open-Meteo)</title>
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <header>
+        <h1>Clima simples (Open‑Meteo)</h1>
+        <span class="subtle">Sem chaves de API</span>
+      </header>
+
+      <form id="weather-form">
+        <div class="field">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M11 4a7 7 0 1 0 4.546 12.32l3.567 3.567a1 1 0 0 0 1.414-1.414l-3.567-3.567A7 7 0 0 0 11 4Zm-5 7a5 5 0 1 1 10 0a5 5 0 0 1-10 0Z" fill="currentColor"/>
+          </svg>
+          <input id="city" name="city" type="text" placeholder="Ex.: São Paulo" required />
+        </div>
+        <button type="submit" aria-label="Buscar clima">Buscar</button>
+      </form>
+
+      <div id="output" class="out muted">Informe uma cidade e clique em Buscar.</div>
+
+      <footer>
+        Dados de <a href="https://open-meteo.com/" target="_blank" rel="noreferrer noopener">Open‑Meteo</a>
+      </footer>
+    </div>
+  </div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
